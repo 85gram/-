@@ -348,7 +348,7 @@
 
     <!-- Application Script -->
     <script>
-        // Preset Boss Data
+       // Preset Boss Data
         const BOSS_PRESETS = [
             {
                 id: 'zakum',
@@ -363,22 +363,6 @@
                 ]
             },
             {
-                id: 'horntail',
-                name: '혼테일',
-                icon: '🐉',
-                defaultItems: [
-                    { name: '혼테일의 목걸이', price: 0, qty: 1, applyFee: true },
-                ]
-            },
-            {
-                id: 'papulatus',
-                name: '크림슨 우드 파티퀘스트',
-                icon: '📦',
-                defaultItems: [
-                    { name: '혼돈의 주문서', price: 0, qty: 1, applyFee: true },
-                ]
-            },
-            {
                 id: 'pianus',
                 name: '말레이시아',
                 icon: '🐻‍❄️',
@@ -387,15 +371,31 @@
                 ]
             },
             {
+                id: 'neotokyo',
+                name: '네오도쿄',
+                icon: '🗼',
+                defaultItems: [
+                    { name: '방어구/장비 드롭', price: 0, qty: 1, applyFee: true }
+                ]
+            },
+            {
+                id: 'horntail',
+                name: '혼테일',
+                icon: '🐉',
+                defaultItems: [
+                    { name: '혼테일의 목걸이', price: 0, qty: 1, applyFee: true }
+                ]
+            },
+            {
                 id: 'pinkbean',
                 name: '핑크빈',
                 icon: '🎀',
                 defaultItems: [
-                    { name: '뭐나오나?', price: 0, qty: 1, applyFee: true },
+                    { name: '뭐나오나?', price: 0, qty: 1, applyFee: true }
                 ]
             }
         ];
-
+        
         // State Store
         let state = {
             partyMembers: [
