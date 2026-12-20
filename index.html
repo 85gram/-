@@ -110,163 +110,494 @@
         }
 
         /* =========================================
+           Cat Heart Button Pink Color Overrides
+           ========================================= */
+        .cat-heart-btn {
+            color: #F472B6 !important;
+        }
+        .cat-heart-btn:hover {
+            color: #F9A8D4 !important;
+        }
+        html:not(.dark) .cat-heart-btn {
+            color: #EC4899 !important;
+        }
+        html:not(.dark) .cat-heart-btn:hover {
+            color: #DB2777 !important;
+        }
+
+        /* =========================================
            Dusty Blue Light Mode Overrides
            ========================================= */
-        html:not(.dark) body {
+        html:not(.dark):not(.cat) body {
             background-color: #F1F4F8;
             color: #102A43;
             background-image: none;
         }
-        html:not(.dark) .glass-panel {
+        html:not(.dark):not(.cat) .glass-panel {
             background: #FFFFFF;
             backdrop-filter: none;
             -webkit-backdrop-filter: none;
             border: 1px solid #DDE3EC;
             box-shadow: 0 2px 10px rgba(16, 42, 67, 0.04);
         }
-        html:not(.dark) .glass-panel-gold {
+        html:not(.dark):not(.cat) .glass-panel-gold {
             background: #FFFFFF;
             backdrop-filter: none;
             -webkit-backdrop-filter: none;
             border: 1px solid #BCCCDC;
             box-shadow: 0 4px 16px rgba(51, 78, 104, 0.08);
         }
-        html:not(.dark) header {
+        html:not(.dark):not(.cat) header {
             background-color: rgba(255, 255, 255, 0.94) !important;
             border-color: #DDE3EC !important;
             box-shadow: 0 1px 6px rgba(16, 42, 67, 0.04);
         }
-        html:not(.dark) header .bg-gradient-to-tr {
+        html:not(.dark):not(.cat) header .bg-gradient-to-tr {
             background-image: linear-gradient(135deg, #486581 0%, #627D98 100%) !important;
             color: #FFFFFF !important;
             box-shadow: 0 4px 12px rgba(72, 101, 129, 0.2) !important;
         }
 
-        /* Surfaces & Borders */
-        html:not(.dark) .bg-slate-900,
-        html:not(.dark) .bg-slate-900\/80,
-        html:not(.dark) .bg-slate-900\/70,
-        html:not(.dark) .bg-slate-900\/50 {
+        html:not(.dark):not(.cat) .bg-slate-900,
+        html:not(.dark):not(.cat) .bg-slate-900\/80,
+        html:not(.dark):not(.cat) .bg-slate-900\/70,
+        html:not(.dark):not(.cat) .bg-slate-900\/50 {
             background-color: #F8FAFC !important;
         }
-        html:not(.dark) .bg-slate-950,
-        html:not(.dark) .bg-slate-950\/80,
-        html:not(.dark) .bg-slate-950\/60 {
+        html:not(.dark):not(.cat) .bg-slate-950,
+        html:not(.dark):not(.cat) .bg-slate-950\/80,
+        html:not(.dark):not(.cat) .bg-slate-950\/60 {
             background-color: #FFFFFF !important;
         }
-        html:not(.dark) .bg-slate-800 {
+        html:not(.dark):not(.cat) .bg-slate-800 {
             background-color: #EBF1F6 !important;
         }
-        html:not(.dark) .hover\:bg-slate-700:hover {
+        html:not(.dark):not(.cat) .hover\:bg-slate-700:hover {
             background-color: #DCE5EE !important;
         }
-        html:not(.dark) .border-slate-800,
-        html:not(.dark) .border-slate-800\/80,
-        html:not(.dark) .border-slate-800\/60,
-        html:not(.dark) .border-slate-700 {
+        html:not(.dark):not(.cat) .border-slate-800,
+        html:not(.dark):not(.cat) .border-slate-800\/80,
+        html:not(.dark):not(.cat) .border-slate-800\/60,
+        html:not(.dark):not(.cat) .border-slate-700 {
             border-color: #DDE3EC !important;
         }
 
-        /* Typography */
-        html:not(.dark) .text-slate-100,
-        html:not(.dark) .text-slate-200 {
+        html:not(.dark):not(.cat) .text-slate-100,
+        html:not(.dark):not(.cat) .text-slate-200 {
             color: #102A43 !important;
         }
-        html:not(.dark) .text-slate-300 {
+        html:not(.dark):not(.cat) .text-slate-300 {
             color: #334E68 !important;
         }
-        html:not(.dark) .text-slate-400,
-        html:not(.dark) .text-slate-500 {
+        html:not(.dark):not(.cat) .text-slate-400,
+        html:not(.dark):not(.cat) .text-slate-500 {
             color: #627D98 !important;
         }
 
-        /* Dusty Blue Accents & Clear Hover States */
-        html:not(.dark) .bg-amber-500 {
+        html:not(.dark):not(.cat) .bg-amber-500 {
             background-color: #486581 !important;
             background-image: none !important;
             color: #FFFFFF !important;
             box-shadow: 0 2px 8px rgba(72, 101, 129, 0.18);
         }
-        html:not(.dark) .hover\:bg-amber-400:hover {
+        html:not(.dark):not(.cat) .hover\:bg-amber-400:hover {
             background-color: #627D98 !important;
             background-image: none !important;
             box-shadow: 0 6px 14px rgba(72, 101, 129, 0.26);
         }
-        html:not(.dark) .bg-amber-500\/10,
-        html:not(.dark) .bg-amber-500\/20,
-        html:not(.dark) .hover\:bg-amber-500\/20:hover {
+        html:not(.dark):not(.cat) .bg-amber-500\/10,
+        html:not(.dark):not(.cat) .bg-amber-500\/20,
+        html:not(.dark):not(.cat) .hover\:bg-amber-500\/20:hover {
             background-color: rgba(72, 101, 129, 0.08) !important;
         }
-        html:not(.dark) .hover\:bg-amber-500\/30:hover {
+        html:not(.dark):not(.cat) .hover\:bg-amber-500\/30:hover {
             background-color: rgba(72, 101, 129, 0.18) !important;
             border-color: #627D98 !important;
             box-shadow: 0 6px 14px rgba(72, 101, 129, 0.16);
         }
-        html:not(.dark) .fee-toggle-label:hover {
+        html:not(.dark):not(.cat) .fee-toggle-label:hover {
             background-color: #EBF1F6 !important;
             border-color: #829AB1 !important;
             box-shadow: 0 4px 10px rgba(72, 101, 129, 0.14);
         }
-        html:not(.dark) .border-amber-500\/20,
-        html:not(.dark) .border-amber-500\/30,
-        html:not(.dark) .border-amber-500\/40,
-        html:not(.dark) .border-amber-500\/50,
-        html:not(.dark) .hover\:border-amber-500\/50:hover,
-        html:not(.dark) .focus\:border-amber-500:focus {
+        html:not(.dark):not(.cat) .border-amber-500\/20,
+        html:not(.dark):not(.cat) .border-amber-500\/30,
+        html:not(.dark):not(.cat) .border-amber-500\/40,
+        html:not(.dark):not(.cat) .border-amber-500\/50,
+        html:not(.dark):not(.cat) .hover\:border-amber-500\/50:hover,
+        html:not(.dark):not(.cat) .focus\:border-amber-500:focus {
             border-color: #829AB1 !important;
         }
-        html:not(.dark) .text-amber-300,
-        html:not(.dark) .text-amber-400 {
+        html:not(.dark):not(.cat) .text-amber-300,
+        html:not(.dark):not(.cat) .text-amber-400 {
             color: #334E68 !important;
         }
-        html:not(.dark) .text-amber-300\/60 {
+        html:not(.dark):not(.cat) .text-amber-300\/60 {
             color: #627D98 !important;
         }
-        html:not(.dark) .accent-amber-500 {
+        html:not(.dark):not(.cat) .accent-amber-500 {
             accent-color: #486581 !important;
         }
 
-        /* Muted Slate-Teal for general emerald, Slightly Higher-Chroma Emerald (#059669) for Summary Key Fonts Only */
-        html:not(.dark) .text-emerald-300,
-        html:not(.dark) .text-emerald-400 {
+        html:not(.dark):not(.cat) .text-emerald-300,
+        html:not(.dark):not(.cat) .text-emerald-400 {
             color: #2B5B6C !important;
         }
-        html:not(.dark) .summary-highlight-emerald {
+        html:not(.dark):not(.cat) .paid-status-btn.is-paid {
+            background-color: #ECFDF5 !important;
+            color: #047857 !important;
+            border-color: #6EE7B7 !important;
+        }
+        html:not(.dark):not(.cat) .paid-status-btn.is-unpaid {
+            background-color: #FFF1F2 !important;
+            color: #9F3A52 !important;
+            border-color: #FECDD3 !important;
+        }
+        html:not(.dark):not(.cat) .paid-status-label.is-paid {
+            color: #059669 !important;
+            font-weight: 700 !important;
+        }
+        html:not(.dark):not(.cat) .summary-highlight-emerald {
             color: #059669 !important;
             font-weight: 800 !important;
         }
-        html:not(.dark) .bg-emerald-950\/30 {
+        html:not(.dark):not(.cat) .bg-emerald-950\/30 {
             background-color: #F4F7FA !important;
         }
-        html:not(.dark) .border-emerald-500\/30 {
+        html:not(.dark):not(.cat) .border-emerald-500\/30 {
             border-color: #D2DCE6 !important;
         }
-        html:not(.dark) .text-rose-400 {
+        html:not(.dark):not(.cat) .text-rose-400 {
             color: #9F3A52 !important;
         }
 
-        /* Summary Watermark & Modal, Toast, Scrollbar */
-        html:not(.dark) #summaryWatermark {
+        html:not(.dark):not(.cat) #summaryWatermark {
             color: rgba(72, 101, 129, 0.08) !important;
         }
-        html:not(.dark) #discordModal > div {
+        html:not(.dark):not(.cat) #discordModal > div {
             background-color: #FFFFFF !important;
             border-color: #DDE3EC !important;
         }
-        html:not(.dark) #toast {
+        html:not(.dark):not(.cat) #toast {
             background-color: #FFFFFF !important;
             color: #102A43 !important;
             border-color: #829AB1 !important;
             box-shadow: 0 10px 24px rgba(16, 42, 67, 0.14) !important;
         }
-        html:not(.dark) ::-webkit-scrollbar-track {
+        html:not(.dark):not(.cat) ::-webkit-scrollbar-track {
             background: #F1F4F8;
         }
-        html:not(.dark) ::-webkit-scrollbar-thumb {
+        html:not(.dark):not(.cat) ::-webkit-scrollbar-thumb {
             background: #BCCCDC;
         }
-        html:not(.dark) ::-webkit-scrollbar-thumb:hover {
+        html:not(.dark):not(.cat) ::-webkit-scrollbar-thumb:hover {
             background: #829AB1;
+        }
+
+        /* =========================================
+           Easter Egg: Pastel Kitty Light Theme (cat + !dark)
+           ========================================= */
+        html.cat:not(.dark) body {
+            background-color: #FDF8FB;
+            color: #4A3548;
+            background-image:
+                radial-gradient(at 15% 15%, rgba(251, 207, 232, 0.45) 0px, transparent 48%),
+                radial-gradient(at 88% 82%, rgba(221, 214, 254, 0.45) 0px, transparent 50%);
+        }
+        html.cat:not(.dark) .glass-panel {
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: none;
+            -webkit-backdrop-filter: none;
+            border: 1px solid #F3D5E5;
+            box-shadow: 0 4px 16px rgba(219, 112, 147, 0.08);
+        }
+        html.cat:not(.dark) .glass-panel-gold {
+            background: #FFFFFF;
+            backdrop-filter: none;
+            -webkit-backdrop-filter: none;
+            border: 1.5px solid #F4A8C8;
+            box-shadow: 0 8px 24px rgba(236, 122, 168, 0.14);
+        }
+        html.cat:not(.dark) header {
+            background-color: rgba(255, 250, 253, 0.95) !important;
+            border-color: #F3D5E5 !important;
+            box-shadow: 0 2px 10px rgba(219, 112, 147, 0.08);
+        }
+        html.cat:not(.dark) header .bg-gradient-to-tr {
+            background-image: linear-gradient(135deg, #F472B6 0%, #C084FC 100%) !important;
+            color: #FFFFFF !important;
+            box-shadow: 0 4px 12px rgba(244, 114, 182, 0.25) !important;
+        }
+        html.cat:not(.dark) .bg-slate-900,
+        html.cat:not(.dark) .bg-slate-900\/80,
+        html.cat:not(.dark) .bg-slate-900\/70,
+        html.cat:not(.dark) .bg-slate-900\/50 {
+            background-color: #FFF7FB !important;
+        }
+        html.cat:not(.dark) .bg-slate-950,
+        html.cat:not(.dark) .bg-slate-950\/80,
+        html.cat:not(.dark) .bg-slate-950\/60 {
+            background-color: #FFFFFF !important;
+        }
+        html.cat:not(.dark) .bg-slate-800 {
+            background-color: #FCE7F3 !important;
+        }
+        html.cat:not(.dark) .hover\:bg-slate-700:hover {
+            background-color: #FBCFE8 !important;
+        }
+        html.cat:not(.dark) .border-slate-800,
+        html.cat:not(.dark) .border-slate-800\/80,
+        html.cat:not(.dark) .border-slate-800\/60,
+        html.cat:not(.dark) .border-slate-700 {
+            border-color: #F3D5E5 !important;
+        }
+        html.cat:not(.dark) .text-slate-100,
+        html.cat:not(.dark) .text-slate-200 {
+            color: #4A3548 !important;
+        }
+        html.cat:not(.dark) .text-slate-300 {
+            color: #6D4C6A !important;
+        }
+        html.cat:not(.dark) .text-slate-400,
+        html.cat:not(.dark) .text-slate-500 {
+            color: #9D7A99 !important;
+        }
+        html.cat:not(.dark) .bg-amber-500 {
+            background-color: #EC4899 !important;
+            background-image: none !important;
+            color: #FFFFFF !important;
+            box-shadow: 0 3px 10px rgba(236, 72, 153, 0.22);
+        }
+        html.cat:not(.dark) .hover\:bg-amber-400:hover {
+            background-color: #DB2777 !important;
+            background-image: none !important;
+        }
+        html.cat:not(.dark) .bg-amber-500\/10,
+        html.cat:not(.dark) .bg-amber-500\/20,
+        html.cat:not(.dark) .hover\:bg-amber-500\/20:hover {
+            background-color: rgba(244, 114, 182, 0.14) !important;
+        }
+        html.cat:not(.dark) .hover\:bg-amber-500\/30:hover {
+            background-color: rgba(244, 114, 182, 0.24) !important;
+            border-color: #F472B6 !important;
+        }
+        html.cat:not(.dark) .fee-toggle-label:hover {
+            background-color: #FCE7F3 !important;
+            border-color: #F472B6 !important;
+        }
+        html.cat:not(.dark) .border-amber-500\/20,
+        html.cat:not(.dark) .border-amber-500\/30,
+        html.cat:not(.dark) .border-amber-500\/40,
+        html.cat:not(.dark) .border-amber-500\/50,
+        html.cat:not(.dark) .hover\:border-amber-500\/50:hover,
+        html.cat:not(.dark) .focus\:border-amber-500:focus {
+            border-color: #F4A8C8 !important;
+        }
+        html.cat:not(.dark) .text-amber-300,
+        html.cat:not(.dark) .text-amber-400 {
+            color: #C026D3 !important;
+        }
+        html.cat:not(.dark) .text-amber-300\/60 {
+            color: #A855F7 !important;
+        }
+        html.cat:not(.dark) .accent-amber-500 {
+            accent-color: #EC4899 !important;
+        }
+        html.cat:not(.dark) .text-emerald-300,
+        html.cat:not(.dark) .text-emerald-400 {
+            color: #0D9488 !important;
+        }
+        html.cat:not(.dark) .paid-status-btn.is-paid {
+            background-color: #ECFDF5 !important;
+            color: #047857 !important;
+            border-color: #6EE7B7 !important;
+        }
+        html.cat:not(.dark) .paid-status-label.is-paid {
+            color: #059669 !important;
+            font-weight: 700 !important;
+        }
+        html.cat:not(.dark) .summary-highlight-emerald {
+            color: #059669 !important;
+            font-weight: 800 !important;
+        }
+        html.cat:not(.dark) .bg-emerald-950\/30 {
+            background-color: #F0FDF9 !important;
+        }
+        html.cat:not(.dark) .border-emerald-500\/30 {
+            border-color: #99F6E4 !important;
+        }
+        html.cat:not(.dark) .text-rose-400 {
+            color: #E11D48 !important;
+        }
+        html.cat:not(.dark) #catThemeBtn {
+            background-color: #FCE7F3 !important;
+            border-color: #F472B6 !important;
+            box-shadow: 0 0 0 2px rgba(244, 114, 182, 0.2);
+        }
+        html.cat:not(.dark) #summaryWatermark {
+            color: rgba(236, 72, 153, 0.12) !important;
+        }
+        html.cat:not(.dark) #discordModal > div {
+            background-color: #FFFFFF !important;
+            border-color: #F3D5E5 !important;
+        }
+        html.cat:not(.dark) #toast {
+            background-color: #FFF7FB !important;
+            color: #4A3548 !important;
+            border-color: #F472B6 !important;
+        }
+
+        /* =========================================
+           Easter Egg: Pastel Purple Night Kitty Theme (cat + dark)
+           ========================================= */
+        html.cat.dark body {
+            background-color: #140F1D;
+            color: #F3E8FF;
+            background-image:
+                radial-gradient(at 18% 18%, rgba(168, 85, 247, 0.18) 0px, transparent 50%),
+                radial-gradient(at 84% 82%, rgba(236, 72, 153, 0.13) 0px, transparent 52%);
+        }
+        html.cat.dark .glass-panel {
+            background: rgba(34, 25, 49, 0.82);
+            border: 1px solid rgba(216, 180, 254, 0.2);
+            box-shadow: 0 4px 20px rgba(10, 6, 18, 0.45);
+        }
+        html.cat.dark .glass-panel-gold {
+            background: rgba(41, 29, 60, 0.9);
+            border: 1.5px solid rgba(232, 121, 249, 0.42);
+            box-shadow: 0 0 24px rgba(192, 132, 252, 0.16);
+        }
+        html.cat.dark header {
+            background-color: rgba(24, 17, 36, 0.92) !important;
+            border-color: rgba(216, 180, 254, 0.2) !important;
+        }
+        html.cat.dark header .bg-gradient-to-tr {
+            background-image: linear-gradient(135deg, #A855F7 0%, #EC4899 100%) !important;
+            color: #FFFFFF !important;
+            box-shadow: 0 4px 14px rgba(168, 85, 247, 0.35) !important;
+        }
+        html.cat.dark .bg-slate-900,
+        html.cat.dark .bg-slate-900\/80,
+        html.cat.dark .bg-slate-900\/70,
+        html.cat.dark .bg-slate-900\/50 {
+            background-color: rgba(27, 19, 41, 0.86) !important;
+        }
+        html.cat.dark .bg-slate-950,
+        html.cat.dark .bg-slate-950\/80,
+        html.cat.dark .bg-slate-950\/60 {
+            background-color: #120C1B !important;
+        }
+        html.cat.dark .bg-slate-800 {
+            background-color: #2E2144 !important;
+        }
+        html.cat.dark .hover\:bg-slate-700:hover {
+            background-color: #3D2B5A !important;
+        }
+        html.cat.dark .border-slate-800,
+        html.cat.dark .border-slate-800\/80,
+        html.cat.dark .border-slate-800\/60,
+        html.cat.dark .border-slate-700 {
+            border-color: rgba(192, 132, 252, 0.22) !important;
+        }
+        html.cat.dark .text-slate-100,
+        html.cat.dark .text-slate-200 {
+            color: #F5EEFF !important;
+        }
+        html.cat.dark .text-slate-300 {
+            color: #D8C4F0 !important;
+        }
+        html.cat.dark .text-slate-400,
+        html.cat.dark .text-slate-500 {
+            color: #A68EC4 !important;
+        }
+        html.cat.dark .bg-amber-500 {
+            background-color: #C084FC !important;
+            background-image: none !important;
+            color: #160E24 !important;
+            box-shadow: 0 4px 14px rgba(192, 132, 252, 0.28);
+        }
+        html.cat.dark .hover\:bg-amber-400:hover {
+            background-color: #D8B4FE !important;
+            background-image: none !important;
+        }
+        html.cat.dark .bg-amber-500\/10,
+        html.cat.dark .bg-amber-500\/20,
+        html.cat.dark .hover\:bg-amber-500\/20:hover {
+            background-color: rgba(192, 132, 252, 0.16) !important;
+        }
+        html.cat.dark .hover\:bg-amber-500\/30:hover {
+            background-color: rgba(192, 132, 252, 0.26) !important;
+            border-color: #E879F9 !important;
+        }
+        html.cat.dark .fee-toggle-label:hover {
+            background-color: #2E2144 !important;
+            border-color: #E879F9 !important;
+        }
+        html.cat.dark .border-amber-500\/20,
+        html.cat.dark .border-amber-500\/30,
+        html.cat.dark .border-amber-500\/40,
+        html.cat.dark .border-amber-500\/50,
+        html.cat.dark .hover\:border-amber-500\/50:hover,
+        html.cat.dark .focus\:border-amber-500:focus {
+            border-color: rgba(232, 121, 249, 0.45) !important;
+        }
+        html.cat.dark .text-amber-300,
+        html.cat.dark .text-amber-400 {
+            color: #E9B8FF !important;
+        }
+        html.cat.dark .text-amber-300\/60 {
+            color: #C49BFF !important;
+        }
+        html.cat.dark .accent-amber-500 {
+            accent-color: #D8B4FE !important;
+        }
+        html.cat.dark .text-emerald-300,
+        html.cat.dark .text-emerald-400 {
+            color: #6EE7B7 !important;
+        }
+        html.cat.dark .bg-emerald-950\/30 {
+            background-color: rgba(16, 65, 58, 0.35) !important;
+        }
+        html.cat.dark .border-emerald-500\/30 {
+            border-color: rgba(110, 231, 183, 0.3) !important;
+        }
+        html.cat.dark .text-rose-400 {
+            color: #FDA4AF !important;
+        }
+        html.cat.dark #catThemeBtn {
+            background-color: #3A2658 !important;
+            border-color: #E879F9 !important;
+            box-shadow: 0 0 0 2px rgba(232, 121, 249, 0.25);
+        }
+        html.cat.dark #summaryWatermark {
+            color: rgba(232, 121, 249, 0.14) !important;
+        }
+        html.cat.dark #discordModal > div {
+            background-color: #221931 !important;
+            border-color: rgba(216, 180, 254, 0.3) !important;
+        }
+        html.cat.dark #toast {
+            background-color: #2A1D3D !important;
+            color: #F5EEFF !important;
+            border-color: #E879F9 !important;
+        }
+
+        /* =========================================
+           Read-only Display Border Softening Only
+           ========================================= */
+        /* 더스티 블루(화이트) */
+        html:not(.dark):not(.cat) :is(.gross-display, .net-display) {
+            border-color: rgba(130, 154, 177, 0.32) !important;
+        }
+
+        /* 파스텔 고양이(화이트) */
+        html.cat:not(.dark) :is(.gross-display, .net-display) {
+            border-color: rgba(244, 168, 200, 0.38) !important;
+        }
+
+        /* 다크 퍼플 고양이(나이트) */
+        html.cat.dark :is(.gross-display, .net-display) {
+            border-color: rgba(192, 132, 252, 0.10) !important;
         }
     </style>
 </head>
@@ -288,6 +619,10 @@
                 </div>
             </div>
             <div class="flex items-center gap-2">
+                <button id="catThemeBtn" onclick="toggleCatTheme()" title="고양이 테마 (이스터 에그)" aria-label="고양이 테마 전환"
+                    class="cat-heart-btn w-7 h-7 text-sm rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 transition flex items-center justify-center shrink-0">
+                    ♥
+                </button>
                 <button id="themeToggleBtn" onclick="toggleTheme()" class="px-3 py-1.5 text-xs rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700 transition flex items-center gap-1.5">
                     <i id="themeToggleIcon" class="fa-solid fa-sun text-amber-400"></i>
                     <span id="themeToggleLabel">화이트 모드</span>
@@ -443,7 +778,7 @@
                             <span id="summaryTotalItemFee">-0 메소</span>
                         </div>
                         <div class="flex justify-between items-center text-xs text-emerald-400 pl-3 border-l-2 border-emerald-500/50">
-                            <span>└ 수수료 차감 후 판매액</span>
+                            <span class="summary-highlight-emerald">└ 수수료 차감 후 판매액</span>
                             <span id="summaryNetItemTotal" class="font-bold summary-highlight-emerald">0 메소</span>
                         </div>
                         <div class="flex justify-between items-center text-xs text-slate-400 pl-3 border-l-2 border-slate-700">
@@ -485,7 +820,7 @@
                             </div>
                             <div class="pt-2 border-t border-amber-500/20 flex justify-between items-center">
                                 <div>
-                                    <span class="text-xs font-bold text-emerald-400 block">택배 기본 입력 금액</span>
+                                    <span class="text-xs font-bold text-emerald-400 block summary-highlight-emerald">택배 기본 입력 금액</span>
                                     <span class="text-[10px] text-slate-400">(기본 분배금 기준)</span>
                                 </div>
                                 <div class="text-right">
@@ -554,8 +889,11 @@
     <!-- Application Script -->
     <script>
         const THEME_KEY = 'maple_calc_theme';
+        const BASE_THEME_KEY = 'maple_calc_base_theme';
         const LIGHT_WATERMARK_EMOJI = '☁️';
         const DARK_WATERMARK_EMOJI = '🍁';
+        const CAT_LIGHT_WATERMARK_EMOJI = '🐾';
+        const CAT_DARK_WATERMARK_EMOJI = '🌙🐾';
 
         function applyTheme(theme) {
             const root = document.documentElement;
@@ -563,25 +901,66 @@
             const label = document.getElementById('themeToggleLabel');
             const watermark = document.getElementById('summaryWatermark');
 
-            if (theme === 'light') {
-                root.classList.remove('dark');
+            const isCat = theme === 'cat-light' || theme === 'cat-dark';
+            const isDark = theme === 'dark' || theme === 'cat-dark';
+
+            root.classList.toggle('dark', isDark);
+            root.classList.toggle('cat', isCat);
+
+            if (theme === 'cat-dark') {
+                if (icon) icon.className = 'fa-solid fa-sun text-amber-400';
+                if (label) label.textContent = '화이트 모드';
+                if (watermark) watermark.textContent = CAT_DARK_WATERMARK_EMOJI;
+            } else if (theme === 'cat-light') {
+                if (icon) icon.className = 'fa-solid fa-moon text-[#486581]';
+                if (label) label.textContent = '나이트 모드';
+                if (watermark) watermark.textContent = CAT_LIGHT_WATERMARK_EMOJI;
+            } else if (theme === 'light') {
                 if (icon) icon.className = 'fa-solid fa-moon text-[#486581]';
                 if (label) label.textContent = '나이트 모드';
                 if (watermark) watermark.textContent = LIGHT_WATERMARK_EMOJI;
             } else {
-                root.classList.add('dark');
                 if (icon) icon.className = 'fa-solid fa-sun text-amber-400';
                 if (label) label.textContent = '화이트 모드';
                 if (watermark) watermark.textContent = DARK_WATERMARK_EMOJI;
             }
+
             localStorage.setItem(THEME_KEY, theme);
+            localStorage.setItem(BASE_THEME_KEY, isDark ? 'dark' : 'light');
         }
 
         function toggleTheme() {
-            const isDark = document.documentElement.classList.contains('dark');
-            const nextTheme = isDark ? 'light' : 'dark';
+            const current = localStorage.getItem(THEME_KEY) || 'dark';
+            const isCurrentlyDark = current === 'dark' || current === 'cat-dark';
+            const isCurrentlyCat = current === 'cat-light' || current === 'cat-dark';
+
+            if (isCurrentlyCat) {
+                const nextTheme = isCurrentlyDark ? 'cat-light' : 'cat-dark';
+                applyTheme(nextTheme);
+                showToast(nextTheme === 'cat-light' ? '화이트 고양이 모드로 전환했습니다.' : '나이트 고양이 모드로 전환했습니다.');
+                return;
+            }
+
+            const nextTheme = isCurrentlyDark ? 'light' : 'dark';
             applyTheme(nextTheme);
             showToast(nextTheme === 'light' ? '더스티 블루(화이트 모드)로 전환했습니다.' : '나이트 모드로 전환했습니다.');
+        }
+
+        function toggleCatTheme() {
+            const current = localStorage.getItem(THEME_KEY) || 'dark';
+            const isCurrentlyDark = current === 'dark' || current === 'cat-dark';
+            const isCurrentlyCat = current === 'cat-light' || current === 'cat-dark';
+
+            if (isCurrentlyCat) {
+                const baseTheme = isCurrentlyDark ? 'dark' : 'light';
+                applyTheme(baseTheme);
+                showToast(baseTheme === 'dark' ? '나이트 모드로 돌아왔습니다.' : '화이트 모드로 돌아왔습니다.');
+                return;
+            }
+
+            const nextTheme = isCurrentlyDark ? 'cat-dark' : 'cat-light';
+            applyTheme(nextTheme);
+            showToast(nextTheme === 'cat-dark' ? '다크 퍼플 고양이 이스터 에그 발동! 🌙🐾' : '파스텔 고양이 이스터 에그 발동! 🐾');
         }
 
         // Preset Boss Data
@@ -737,8 +1116,9 @@
         }
 
         window.addEventListener('DOMContentLoaded', () => {
-            const savedTheme = localStorage.getItem(THEME_KEY) || 'dark';
-            applyTheme(savedTheme);
+            const rawTheme = localStorage.getItem(THEME_KEY) || 'dark';
+            const normalizedTheme = rawTheme === 'cat' ? 'cat-light' : rawTheme;
+            applyTheme(normalizedTheme);
 
             const loaded = loadSavedState();
             if (!loaded) {
@@ -801,7 +1181,7 @@
                         <option value="해적" ${member.job === '해적' ? 'selected' : ''}>해적</option>
                     </select>
 
-                    <button onclick="togglePaidStatus(${member.id})" class="px-2.5 py-1 rounded-lg text-xs font-medium transition whitespace-nowrap ${member.isPaid ? 'bg-emerald-500/20 text-emerald-400 border border-emerald-500/30' : 'bg-rose-500/10 text-rose-400 border border-rose-500/20'}">
+                    <button onclick="togglePaidStatus(${member.id})" class="paid-status-btn px-2.5 py-1 rounded-lg text-xs font-medium transition whitespace-nowrap ${member.isPaid ? 'is-paid bg-emerald-500/20 text-emerald-400 border border-emerald-500/30' : 'is-unpaid bg-rose-500/10 text-rose-400 border border-rose-500/20'}">
                         ${member.isPaid ? '지급완료 ✓' : '미지급'}
                     </button>
 
@@ -1218,7 +1598,7 @@
                                 <span class="text-[10px] px-1.5 py-0.5 rounded bg-slate-800 text-slate-400 border border-slate-700">${member.job}</span>
                             </div>
                             <div class="flex items-center gap-2 mt-0.5">
-                                <span class="text-[10px] ${member.isPaid ? 'text-emerald-400 font-semibold' : 'text-slate-400'}">
+                                <span class="paid-status-label text-[10px] ${member.isPaid ? 'is-paid text-emerald-400 font-semibold' : 'is-unpaid text-slate-400'}">
                                     ${member.isPaid ? '✓ 지급 완료' : '미지급'}
                                 </span>
                                 ${memberExtraBonus > 0 ? `<span class="text-[10px] text-amber-400 font-medium bg-amber-500/10 px-1.5 py-0.2 rounded border border-amber-500/20">${bonusLabels.join(', ')} 총 ${formatNumber(totalMemberTarget)}</span>` : ''}
