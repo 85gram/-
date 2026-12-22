@@ -608,19 +608,99 @@
         /* =========================================
            Read-only Display Border Softening Only
            ========================================= */
-        /* 더스티 블루(화이트) */
         html:not(.dark):not(.cat) :is(.gross-display, .net-display) {
             border-color: rgba(130, 154, 177, 0.32) !important;
         }
-
-        /* 파스텔 고양이(화이트) */
         html.cat:not(.dark) :is(.gross-display, .net-display) {
             border-color: rgba(244, 168, 200, 0.38) !important;
         }
-
-        /* 다크 퍼플 고양이(나이트) */
         html.cat.dark :is(.gross-display, .net-display) {
             border-color: rgba(192, 132, 252, 0.10) !important;
+        }
+
+        /* =========================================
+           Watermark Layering Fix
+           ========================================= */
+        .glass-panel-gold > :not(#summaryWatermark) {
+            position: relative;
+            z-index: 1;
+        }
+        #summaryWatermark {
+            z-index: 0;
+        }
+
+        /* =========================================
+           Compact Viewport Paid Toggle in Settlement
+           ========================================= */
+        .settlement-paid-btn {
+            display: none;
+        }
+        @media (max-width: 1024px) {
+            .settlement-paid-btn {
+                display: inline-flex;
+                align-items: center;
+                gap: 0.25rem;
+            }
+        }
+
+        /* =========================================
+           Header 2-Row Breakpoint (max-width: 1024px)
+           ========================================= */
+        @media (max-width: 1024px) {
+            header {
+                position: sticky;
+                top: 0;
+            }
+            header > .max-w-7xl {
+                height: auto;
+                min-height: 4rem;
+                padding-top: 0.65rem;
+                padding-bottom: 0.65rem;
+                flex-direction: column;
+                align-items: stretch;
+                gap: 0.6rem;
+            }
+            header > .max-w-7xl > div:first-child {
+                align-items: flex-start;
+            }
+            header h1 {
+                font-size: 0.98rem;
+                line-height: 1.3;
+                flex-wrap: wrap;
+                gap: 0.35rem;
+            }
+            header > .max-w-7xl > div:last-child {
+                display: flex;
+                align-items: center;
+                gap: 0.4rem;
+                overflow-x: auto;
+                -webkit-overflow-scrolling: touch;
+                scrollbar-width: none;
+                padding-bottom: 0.1rem;
+            }
+            header > .max-w-7xl > div:last-child::-webkit-scrollbar {
+                display: none;
+            }
+            header > .max-w-7xl > div:last-child > button {
+                flex-shrink: 0;
+                white-space: nowrap;
+                min-height: 36px;
+                padding-left: 0.7rem;
+                padding-right: 0.7rem;
+            }
+            #catThemeBtn {
+                width: 36px;
+                height: 36px;
+            }
+        }
+
+        /* =========================================
+           Mobile Only (max-width: 640px)
+           ========================================= */
+        @media (max-width: 640px) {
+            #summaryWatermark {
+                display: none !important;
+            }
         }
     </style>
 </head>
@@ -1613,14 +1693,18 @@
 
                 return `
                 <div class="bg-slate-900/80 p-3.5 rounded-xl border border-slate-800 flex items-center justify-between gap-3">
-                    <div class="flex items-center gap-2">
-                        <span class="text-xs font-mono text-slate-500 w-4 text-center">${index + 1}</span>
-                        <div>
-                            <div class="flex items-center gap-2">
+                    <div class="flex items-center gap-2 min-w-0">
+                        <span class="text-xs font-mono text-slate-500 w-4 text-center shrink-0">${index + 1}</span>
+                        <div class="min-w-0">
+                            <div class="flex items-center gap-1.5 flex-wrap">
                                 <span class="font-bold text-sm text-slate-100">${escapeHtml(member.name)}</span>
                                 <span class="text-[10px] px-1.5 py-0.5 rounded bg-slate-800 text-slate-400 border border-slate-700">${member.job}</span>
+                                <button type="button" onclick="togglePaidStatus(${member.id})"
+                                    class="settlement-paid-btn paid-status-btn px-2 py-0.5 rounded-md text-[10px] font-medium transition whitespace-nowrap ${member.isPaid ? 'is-paid bg-emerald-500/20 text-emerald-400 border border-emerald-500/30' : 'is-unpaid bg-rose-500/10 text-rose-400 border border-rose-500/20'}">
+                                    ${member.isPaid ? '지급완료 ✓' : '미지급'}
+                                </button>
                             </div>
-                            <div class="flex items-center gap-2 mt-0.5">
+                            <div class="flex items-center gap-2 mt-0.5 flex-wrap">
                                 <span class="paid-status-label text-[10px] ${member.isPaid ? 'is-paid text-emerald-400 font-semibold' : 'is-unpaid text-slate-400'}">
                                     ${member.isPaid ? '✓ 지급 완료' : '미지급'}
                                 </span>
@@ -1629,7 +1713,7 @@
                         </div>
                     </div>
 
-                    <div class="text-right">
+                    <div class="text-right shrink-0">
                         <span class="text-[10px] text-emerald-400 block font-semibold">택배 입력 금액</span>
                         <span class="font-mono font-bold text-sm text-emerald-300">
                             +${formatNumber(memberSendAmount)} 메소
